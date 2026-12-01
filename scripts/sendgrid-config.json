@@ -160,6 +160,16 @@
                 "uploadDeadline": "st 3. 6. 2026 v 18:42",
                 "uploadUrl": "https://www.swapper.cz/vstupenky/prodane/12345/nahrat"
             }
+        },
+        {
+            "id": "d-78b1bc1a6d4a4719851248ed47f6c00c",
+            "file": "seller-listing-boost.html",
+            "name": "seller-listing-boost",
+            "subject": "Tipy, jak prodat vstupenky na {{eventName}}",
+            "testData": {
+                "eventName": "Lucie ve Foru",
+                "listingUrl": "https://www.swapper.cz/udalosti/987/lucie-ve-foru/nabidka/12345"
+            }
         }
     ]
 }
