@@ -160,6 +160,20 @@
                 "uploadDeadline": "st 3. 6. 2026 v 18:42",
                 "uploadUrl": "https://www.swapper.cz/vstupenky/prodane/12345/nahrat"
             }
+        },
+        {
+            "id": "d-302130e40fd746f9bb506d264550c857",
+            "file": "tickets-notification.html",
+            "name": "tickets-notification",
+            "subject": "Nové vstupenky na {{eventName}}",
+            "testData": {
+                "eventId": "4",
+                "eventName": "Monstercat Uncaged",
+                "ticketCountText": "2 vstupenky",
+                "ticketCount": "2",
+                "price": "1 250 Kč",
+                "listingUrl": "https://www.swapper.cz/udalosti/4/monstercat-uncaged/nabidka/12345?utm_source=email&utm_medium=email&utm_campaign=tickets_notification"
+            }
         }
     ]
 }
