@@ -184,6 +184,15 @@
                 "eventName": "Lucie ve Foru",
                 "listingUrl": "https://www.swapper.cz/udalosti/987/lucie-ve-foru/nabidka/12345"
             }
+        },
+        {
+            "id": "d-04628ba9314e442d82f14c8ffd264b33",
+            "file": "account-deleted.html",
+            "name": "account-deleted",
+            "subject": "Tvůj účet na Swapperu je zrušený",
+            "testData": {
+                "retainedUntil": "15.07.2027"
+            }
         }
     ]
 }
