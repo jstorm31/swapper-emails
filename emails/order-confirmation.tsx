@@ -162,7 +162,7 @@ export const OrderConfirmationEmail = (props: OrderConfirmationEmailProps) => {
             </Text>
             <Text style={legal}>
                 Provozovatel služby: Swapper s.r.o., Školská 660/3, Nové Město, 110 00 Praha 1 · IČO 17945925 · neplátce
-                DPH · Spisová značka C 103947, Krajský soud v Ostravě.
+                DPH · Spisová značka C 452209, Městský soud v Praze.
             </Text>
             <Text style={legal}>
                 <Link style={legalLink} href="https://www.swapper.cz/obchodni-podminky">
